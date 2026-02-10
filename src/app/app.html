@@ -1,0 +1,7 @@
+<main class="container">
+  <app-header title="Todo Studio" [total]="totalTasks()" [completed]="completedTasks()" />
+
+  <app-todo-input (add)="handleAddTodo($event)" />
+
+  <app-todo-list [todos]="todos()" (toggle)="handleToggleTodo($event)" (remove)="handleDeleteTodo($event)" />
+</main>
